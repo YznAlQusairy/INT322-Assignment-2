@@ -1,0 +1,2 @@
+# Optional local server override. Usually NetBeans resolves the GlassFish installation.
+# j2ee.server.home=C:/path/to/glassfish7/glassfish
